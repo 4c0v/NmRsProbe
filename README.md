@@ -2,6 +2,7 @@
 Somewhat of what I know about how GTA V drives Euphoria whatever NaturalMotion ART
 
 This is my own mapping of Euphoria for the Legacy version
+
   ![Euphoria Map](Maps/E.png)
   
 All addresses are for the Legacy build with image base `0x140000000` and where it says probably that means it's my interpretation and where it says untested that means I read it in the code but haven't seen it in game
